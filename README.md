@@ -13,13 +13,13 @@ Repository synchronizes with the NVD every 2 hours.
 ### Last Repository Update
 
 ```plain
-2026-11-28T11:00:25.467957+00:00
+2026-11-28T13:00:25.339574+00:00
 ```
 
 ### Most recent CVE Modification Timestamp synchronized with NVD
 
 ```plain
-2026-11-28T10:17:00.697000+00:00
+2026-11-28T12:17:42.177000+00:00
 ```
 
 ### Last Data Feed Release
@@ -33,22 +33,23 @@ Download and Changelog: [Click](https://github.com/fkie-cad/nvd-json-data-feeds/
 ### Total Number of included CVEs
 
 ```plain
-433365
+433368
 ```
 
 ### CVEs added in the last Commit
 
-Recently added CVEs: `2`
+Recently added CVEs: `3`
 
-- [CVE-2026-138005](CVE-2026/CVE-2026-1380xx/CVE-2026-138005.json) (`2026-11-28T10:17:00.010`)
-- [CVE-2026-138036](CVE-2026/CVE-2026-1380xx/CVE-2026-138036.json) (`2026-11-28T10:17:00.503`)
+- [CVE-2026-138037](CVE-2026/CVE-2026-1380xx/CVE-2026-138037.json) (`2026-11-28T12:17:41.370`)
+- [CVE-2026-138038](CVE-2026/CVE-2026-1380xx/CVE-2026-138038.json) (`2026-11-28T12:17:41.817`)
+- [CVE-2026-5771](CVE-2026/CVE-2026-57xx/CVE-2026-5771.json) (`2026-11-28T12:17:42.027`)
 
 
 ### CVEs modified in the last Commit
 
 Recently modified CVEs: `1`
 
-- [CVE-2026-118082](CVE-2026/CVE-2026-1180xx/CVE-2026-118082.json) (`2026-11-28T09:16:31.743`)
+- [CVE-2026-132876](CVE-2026/CVE-2026-1328xx/CVE-2026-132876.json) (`2026-11-28T12:17:39.830`)
 
 
 ## Download and Usage
