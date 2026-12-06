@@ -13,13 +13,13 @@ Repository synchronizes with the NVD every 2 hours.
 ### Last Repository Update
 
 ```plain
-2026-12-06T07:00:27.163498+00:00
+2026-12-06T11:00:27.018456+00:00
 ```
 
 ### Most recent CVE Modification Timestamp synchronized with NVD
 
 ```plain
-2026-12-06T06:17:15.460000+00:00
+2026-12-06T09:18:37.857000+00:00
 ```
 
 ### Last Data Feed Release
@@ -33,27 +33,25 @@ Download and Changelog: [Click](https://github.com/fkie-cad/nvd-json-data-feeds/
 ### Total Number of included CVEs
 
 ```plain
-439360
+439364
 ```
 
 ### CVEs added in the last Commit
 
-Recently added CVEs: `8`
+Recently added CVEs: `4`
 
-- [CVE-2026-104640](CVE-2026/CVE-2026-1046xx/CVE-2026-104640.json) (`2026-12-06T06:17:13.310`)
-- [CVE-2026-111968](CVE-2026/CVE-2026-1119xx/CVE-2026-111968.json) (`2026-12-06T06:17:14.807`)
-- [CVE-2026-118419](CVE-2026/CVE-2026-1184xx/CVE-2026-118419.json) (`2026-12-06T06:17:14.910`)
-- [CVE-2026-119041](CVE-2026/CVE-2026-1190xx/CVE-2026-119041.json) (`2026-12-06T06:17:15.070`)
-- [CVE-2026-128903](CVE-2026/CVE-2026-1289xx/CVE-2026-128903.json) (`2026-12-06T06:17:15.170`)
-- [CVE-2026-13141](CVE-2026/CVE-2026-131xx/CVE-2026-13141.json) (`2026-12-06T06:17:15.460`)
-- [CVE-2026-132060](CVE-2026/CVE-2026-1320xx/CVE-2026-132060.json) (`2026-12-06T06:17:15.270`)
-- [CVE-2026-132067](CVE-2026/CVE-2026-1320xx/CVE-2026-132067.json) (`2026-12-06T06:17:15.370`)
+- [CVE-2026-136104](CVE-2026/CVE-2026-1361xx/CVE-2026-136104.json) (`2026-12-06T09:18:36.727`)
+- [CVE-2026-145738](CVE-2026/CVE-2026-1457xx/CVE-2026-145738.json) (`2026-12-06T09:18:37.120`)
+- [CVE-2026-145754](CVE-2026/CVE-2026-1457xx/CVE-2026-145754.json) (`2026-12-06T09:18:37.403`)
+- [CVE-2026-145755](CVE-2026/CVE-2026-1457xx/CVE-2026-145755.json) (`2026-12-06T09:18:37.660`)
 
 
 ### CVEs modified in the last Commit
 
-Recently modified CVEs: `0`
+Recently modified CVEs: `2`
 
+- [CVE-2026-118083](CVE-2026/CVE-2026-1180xx/CVE-2026-118083.json) (`2026-12-06T09:18:35.383`)
+- [CVE-2026-16529](CVE-2026/CVE-2026-165xx/CVE-2026-16529.json) (`2026-12-06T09:18:37.857`)
 
 
 ## Download and Usage
